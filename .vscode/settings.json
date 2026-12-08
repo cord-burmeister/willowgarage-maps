@@ -8,5 +8,6 @@
         "miktex",
         "pandoc",
         "willowgarage"
-    ]
+    ],
+    "cmake.sourceDirectory": "C:/git/willowgarage-maps/willowgarage_maps"
 }
