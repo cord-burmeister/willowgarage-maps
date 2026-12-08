@@ -1,0 +1,20 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.folder.startsWith("docs")
+        - file.ext == "md"
+  - type: kanban
+    name: Kanban
+    filters:
+      and:
+        - file.folder.startsWith("docs")
+        - file.ext == "md"
+    groupBy:
+      property: state
+      direction: ASC
+    groupOrder:
+      - 
+      - to-do
+      - review

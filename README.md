@@ -38,4 +38,27 @@ choco install powershell-core -y
 choco install plantuml -y
 ```
 
+You can then generate the book with the powershell script
 
+``` powershell
+GenerateBooks.ps1
+```
+
+## Managing the documents with obsidian
+
+The repository can be handled as a vault for obsidian. This gives the possibility to manage the single markdown source files per status.
+Using the frontmatter with properties to manage the status of the chapters.
+
+Use the Obsidan-Base view $\to$ Kanban to keep track of the status
+
+![Obsidian Kanban](docs/obsidian-kanban.png)
+
+To maintain the correlation we generate markdown files with links.
+
+``` powershell
+GenerateContentIndex.ps1
+```
+
+These can be viewed with
+
+![Obsidian Graph](docs/obsidian-graph.png)

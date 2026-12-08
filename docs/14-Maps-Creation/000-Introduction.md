@@ -4,7 +4,7 @@ header-includes:
 output:
   pdf_document:
     keep_tex: yes
-state: to-do
+state: review
 ---
 
 # Introduction

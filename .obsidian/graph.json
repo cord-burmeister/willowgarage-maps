@@ -1,0 +1,58 @@
+{
+  "collapse-filter": false,
+  "search": "path:docs  ",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "[\"state\":\"done\"",
+      "color": {
+        "a": 1,
+        "rgb": 6084212
+      }
+    },
+    {
+      "query": "[\"state\":\"to-do\"",
+      "color": {
+        "a": 1,
+        "rgb": 15244055
+      }
+    },
+    {
+      "query": "[\"state\":\"in-progress\"",
+      "color": {
+        "a": 1,
+        "rgb": 11392604
+      }
+    },
+    {
+      "query": "[\"state\":\"review\"",
+      "color": {
+        "a": 1,
+        "rgb": 6084188
+      }
+    },
+    {
+      "query": "file:content.md",
+      "color": {
+        "a": 1,
+        "rgb": 6084269
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.7132754626224408,
+  "close": true
+}

@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "13feb9cf6407533f",
+    "type": "split",
+    "children": [
+      {
+        "id": "5db58285979f39c0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a342eb4012b4f6de",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/14-Maps-Creation/200-Gazebo/index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "index"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2fd941607aff1ed4",
+    "type": "split",
+    "children": [
+      {
+        "id": "05ca2f33d52ccc49",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "49192c09b9331b32",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "46f2cb8494a395df",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8e35099ee2af5101",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 213.5
+  },
+  "right": {
+    "id": "ae4e94073a3df5a3",
+    "type": "split",
+    "children": [
+      {
+        "id": "8e413758d6ea8df5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "113f33b95d9d8bce",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "docs/14-Maps-Creation/200-Gazebo/index.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "a3c3a32fe0662649",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "docs/14-Maps-Creation/200-Gazebo/index.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "ba2e427cc37b23de",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "de3c6e071b316a25",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ed0e6eef6d2f3c29",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "docs/14-Maps-Creation/200-Gazebo/index.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a342eb4012b4f6de",
+  "lastOpenFiles": [
+    "docs/14-Maps-Creation/content.md",
+    "output/Maps-Creation.pdf",
+    "docs/14-Maps-Creation/020-Overview.md",
+    "docs/14-Maps-Creation/010-Motivation.md",
+    "docs/14-Maps-Creation/000-Introduction.md",
+    "docs/obsidian-graph.png",
+    "docs/obsidian-graph.png.0.pdnSave",
+    "docs/14-Maps-Creation/200-Gazebo/100-Gazebo.md",
+    "content.md",
+    "GenerateContentIndex.ps1",
+    "Obsidian-Base.base",
+    "docs/obsidian-kanban.png",
+    "docs/obsidian-kanban.png.0.pdnSave",
+    "docs/14-Maps-Creation/200-Gazebo/index.md",
+    "README.md"
+  ]
+}
