@@ -1,3 +1,6 @@
+---
+state: review
+---
 # SDFormat
 
 SDFormat (Simulation Description Format), sometimes abbreviated as SDF, is an XML format that describes objects and environments for robot simulators, visualization, and control. Originally developed as part of the Gazebo robot simulator, SDFormat was designed with scientific robot applications in mind. Over the years, SDFormat has become a stable, robust, and extensible format capable of describing all aspects of robots, static and dynamic objects, lighting, terrain, and even physics.
@@ -17,6 +20,9 @@ Do not mix and match the following versions
 | Harmonic | 13          | 1.10      | LTS   |
 | Garden   | 12          | 1.9       |       |
 | Fortress | 11          | 1.8       | LTS   |
+
+!!! Tip "Use new format"
+    We use here SDFormat 1.10 for Harmonic and higher versions of Gazebo.
 
 ## Recommended practice for the workspace
 

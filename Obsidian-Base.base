@@ -17,4 +17,5 @@ views:
     groupOrder:
       - 
       - to-do
+      - in-progress
       - review
