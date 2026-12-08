@@ -1,3 +1,6 @@
+---
+state: review
+---
 # Gazebo Versioning
 
 A release of Gazebo consists of a set of versioned Gazebo Libraries. Each library follows semantic versioning, and the major version of a library is guaranteed not to change with an Gazebo release. 
