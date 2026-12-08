@@ -7,6 +7,12 @@ state: to-do
 
 Below is a workflow that avoids the usual pitfalls: messy exports, inconsistent scales, broken collisions, and semantic layers that don’t survive the trip into Gazebo.
 
+## Import from original model
+
+First we import the original model
+
+![Imported Model](images/blender-import.png)
+
 ## Authoring in Blender
 
 ### Goal: Produce clean, simulation‑ready geometry
