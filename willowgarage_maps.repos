@@ -1,0 +1,6 @@
+repositories:
+  willowgarage_maps:
+    type: git
+    url: https://github.com/cord-burmeister/willowgarage-maps.git
+    version: main
+
