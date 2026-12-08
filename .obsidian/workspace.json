@@ -11,14 +11,13 @@
             "id": "a342eb4012b4f6de",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "docs/14-Maps-Creation/200-Gazebo/index.md",
-                "mode": "source",
-                "source": false
+                "file": "Obsidian-Base.base",
+                "viewName": "Kanban"
               },
-              "icon": "lucide-file",
-              "title": "index"
+              "icon": "lucide-kanban-square",
+              "title": "Obsidian-Base"
             }
           }
         ]
@@ -161,7 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "docs/14-Maps-Creation/200-Gazebo/index.md",
+                "file": "Obsidian-Base.base",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,20 +189,36 @@
   },
   "active": "a342eb4012b4f6de",
   "lastOpenFiles": [
+    "willowgarage_maps/models/Willow_Garage_HD/materials/textures/__Wood_Bamboo_Medium_1.png",
+    "willowgarage_maps/models/Willow_Garage_HD/materials/textures/__auto_2.png",
+    "willowgarage_maps/models/Willow_Garage_HD/materials/textures/__auto_12.png",
+    "willowgarage_maps/models/Willow_Garage_HD/materials/textures/Wood_Cherry_Original_.png",
+    "willowgarage_maps/models/Willow_Garage_HD/materials/textures/Wood_Bamboo_Medium_.png",
+    "willowgarage_maps/models/Willow_Garage_HD/materials/textures/Stone_Brushed_Khaki_.png",
+    "willowgarage_maps/models/Willow_Garage_HD/materials/textures/Carpet_Berber_Pattern_Gray_.png",
+    "willowgarage_maps/models/Willow_Garage_HD/thumbnails/4.png",
+    "willowgarage_maps/models/Willow_Garage_HD/thumbnails/2.png",
+    "willowgarage_maps/models/Willow_Garage_HD/thumbnails/5.png",
+    "willowgarage_maps/models/Willow_Garage_HD/meshes/willowgarage_visual.dae",
+    "willowgarage_maps/models/Willow_Garage_HD/thumbnails/3.png",
+    "willowgarage_maps/models/Willow_Garage_HD/meshes/willowgarage_collision.dae",
+    "willowgarage_maps/models/Willow_Garage_HD/materials/textures",
+    "willowgarage_maps/models/Willow_Garage_HD/model.sdf",
+    "willowgarage_maps/models/Willow_Garage_HD/thumbnails",
+    "willowgarage_maps/models/Willow_Garage_HD/model.config",
+    "willowgarage_maps/models/Willow_Garage_HD/meshes",
+    "willowgarage_maps/models/Willow_Garage_HD/materials",
+    "willowgarage_maps/worlds/willowgarage.world",
+    "willowgarage_maps/models/Willow_Garage_HD",
+    "docs/14-Maps-Creation/200-Gazebo/102-Gazebo-Versions.md",
+    "docs/14-Maps-Creation/200-Gazebo/100-Gazebo.md",
     "docs/14-Maps-Creation/content.md",
-    "output/Maps-Creation.pdf",
+    "content.md",
+    "README.md",
+    "PROVENANCE.md",
     "docs/14-Maps-Creation/020-Overview.md",
     "docs/14-Maps-Creation/010-Motivation.md",
-    "docs/14-Maps-Creation/000-Introduction.md",
-    "docs/obsidian-graph.png",
-    "docs/obsidian-graph.png.0.pdnSave",
-    "docs/14-Maps-Creation/200-Gazebo/100-Gazebo.md",
-    "content.md",
-    "GenerateContentIndex.ps1",
-    "Obsidian-Base.base",
-    "docs/obsidian-kanban.png",
-    "docs/obsidian-kanban.png.0.pdnSave",
     "docs/14-Maps-Creation/200-Gazebo/index.md",
-    "README.md"
+    "docs/14-Maps-Creation/000-Introduction.md"
   ]
 }
