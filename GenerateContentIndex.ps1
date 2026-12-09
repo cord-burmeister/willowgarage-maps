@@ -1,6 +1,6 @@
 <# 
 .SYNOPSIS
-    Generates content.md index files for folders that contain a latex-metadata*.yaml file.
+    Generates content.md index files for metadata roots and each nested folder level.
 
 .PARAMETER RepositoryRoot
     Repository directory to scan. Defaults to the directory containing this script.
@@ -82,54 +82,99 @@ function Get-RelativePath {
     )
 }
 
-$metadataFiles = Get-ChildItem -LiteralPath $RepositoryRoot -Recurse -File -Filter 'latex-metadata*.yaml'
-$folderIndexes = @()
+function Write-FolderContentIndex {
+    param (
+        [Parameter(Mandatory)]
+        [string] $FolderPath,
 
-foreach ($metadataFile in $metadataFiles) {
-    $folder = $metadataFile.Directory
-    $title = Get-MetadataTitle -MetadataPath $metadataFile.FullName
+        [Parameter(Mandatory)]
+        [string] $Title
+    )
 
-    $markdownFiles = Get-ChildItem -LiteralPath $folder.FullName -Recurse -File -Filter '*.md' |
-        Where-Object {
-            $_.Name -ne 'content.md' 
-        } |
-        Sort-Object {
-            $_.FullName.Substring($folder.FullName.Length).TrimStart('\', '/')
-        }
+    $subfolders = Get-ChildItem -LiteralPath $FolderPath -Directory |
+        Sort-Object Name
+
+    $files = Get-ChildItem -LiteralPath $FolderPath -File |
+        Where-Object { $_.Name -ne 'content.md' } |
+        Sort-Object Name
 
     $lines = @(
-        "# $title",
+        "# $Title",
         "",
-        "## Content",
+        "## Subfolders",
         ""
     )
 
-    if ($markdownFiles.Count -eq 0) {
-        $lines += "_No Markdown content files found._"
+    if ($subfolders.Count -eq 0) {
+        $lines += "_No subfolders found._"
     }
     else {
-        foreach ($markdownFile in $markdownFiles) {
-            $relativePath = Get-RelativePath -FromDirectory $folder.FullName -ToPath $markdownFile.FullName
-            $text = [System.IO.Path]::GetFileNameWithoutExtension($markdownFile.Name)
-
-            $lines += Convert-ToMarkdownLink -Text $text -Path $relativePath
+        foreach ($subfolder in $subfolders) {
+            $subfolderContentPath = Join-Path $subfolder.FullName 'content.md'
+            $relativePath = Get-RelativePath -FromDirectory $FolderPath -ToPath $subfolderContentPath
+            $lines += Convert-ToMarkdownLink -Text $subfolder.Name -Path $relativePath
         }
     }
 
-    $contentPath = Join-Path $folder.FullName 'content.md'
+    $lines += @(
+        "",
+        "## Files",
+        ""
+    )
+
+    if ($files.Count -eq 0) {
+        $lines += "_No files found._"
+    }
+    else {
+        foreach ($file in $files) {
+            $relativePath = Get-RelativePath -FromDirectory $FolderPath -ToPath $file.FullName
+            $lines += Convert-ToMarkdownLink -Text $file.Name -Path $relativePath
+        }
+    }
+
+    $contentPath = Join-Path $FolderPath 'content.md'
     [System.IO.File]::WriteAllText(
         $contentPath,
         (($lines -join "`n") + "`n"),
         [System.Text.UTF8Encoding]::new($false)
     )
 
+    Write-Host "Generated $contentPath"
+}
+
+$metadataFiles = Get-ChildItem -LiteralPath $RepositoryRoot -Recurse -File -Filter 'latex-metadata*.yaml'
+$folderIndexes = @()
+
+foreach ($metadataRoot in ($metadataFiles | Group-Object DirectoryName)) {
+    $folder = Get-Item -LiteralPath $metadataRoot.Name
+    $primaryMetadataFile = $metadataRoot.Group | Sort-Object FullName | Select-Object -First 1
+    $title = Get-MetadataTitle -MetadataPath $primaryMetadataFile.FullName
+
+    $allFolders = @($folder) + (
+        Get-ChildItem -LiteralPath $folder.FullName -Recurse -Directory |
+            Sort-Object {
+                $_.FullName.Substring($folder.FullName.Length).TrimStart('\', '/')
+            }
+    )
+
+    foreach ($currentFolder in $allFolders) {
+        $folderTitle = if ($currentFolder.FullName -eq $folder.FullName) {
+            $title
+        }
+        else {
+            $currentFolder.Name
+        }
+
+        Write-FolderContentIndex -FolderPath $currentFolder.FullName -Title $folderTitle
+    }
+
+    $contentPath = Join-Path $folder.FullName 'content.md'
+
     $relativeContentPath = Get-RelativePath -FromDirectory $RepositoryRoot -ToPath $contentPath
     $folderIndexes += [PSCustomObject] @{
         Title = $title
         Path = $relativeContentPath
     }
-
-    Write-Host "Generated $contentPath"
 }
 
 $rootLines = @(

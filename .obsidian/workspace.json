@@ -11,13 +11,10 @@
             "id": "a342eb4012b4f6de",
             "type": "leaf",
             "state": {
-              "type": "bases",
-              "state": {
-                "file": "Obsidian-Base.base",
-                "viewName": "Kanban"
-              },
-              "icon": "lucide-kanban-square",
-              "title": "Obsidian-Base"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -160,7 +157,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Obsidian-Base.base",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -189,25 +185,33 @@
   },
   "active": "a342eb4012b4f6de",
   "lastOpenFiles": [
+    "docs/14-Maps-Creation/images/content.md",
+    "docs/14-Maps-Creation/205-Blender/images/content.md",
+    "docs/14-Maps-Creation/205-Blender/content.md",
+    "docs/14-Maps-Creation/200-Gazebo/images/content.md",
+    "docs/14-Maps-Creation/200-Gazebo/content.md",
+    "Obsidian-Base.base",
+    "docs/14-Maps-Creation/205-Blender/350-Blender-Robotics-Workflow.md",
+    "docs/14-Maps-Creation/205-Blender/370-Advanced-Workflow.md",
+    "docs/14-Maps-Creation/205-Blender/360-gazebo_sdf_static_model_exporter.md",
+    "docs/14-Maps-Creation/010-Motivation.md",
+    "docs/14-Maps-Creation/020-Overview.md",
+    "docs/14-Maps-Creation/205-Blender/300-Blender.md",
     "willowgarage_maps/worlds/willowgarage.world",
     "docs/14-Maps-Creation/205-Blender/images/blender-import.png",
     "willowgarage_maps/models/Willow_Garage/meshes/willowgarage.glb",
     "willowgarage_maps/models/Willow_Garage/New Folder",
     "willowgarage_maps/models/Willow_Garage/meshes",
     "docs/14-Maps-Creation/200-Gazebo/102-Gazebo-Versions.md",
-    "Obsidian-Base.base",
     "docs/14-Maps-Creation/200-Gazebo/100-Gazebo.md",
     "docs/14-Maps-Creation/200-Gazebo/105-SDF-Format.md",
-    "docs/14-Maps-Creation/205-Blender/300-Blender.md",
     "willowgarage_maps/models/Willow_Garage/model.config",
     "willowgarage_maps/models/Willow_Garage/model.sdf",
     "willowgarage_maps/models/Willow_Garage",
     "willowgarage_maps/models/Neuer Ordner",
     "docs/14-Maps-Creation/205-Blender/images/blender-glb-export.png",
     "docs/14-Maps-Creation/205-Blender/images/blender-glb-export.png.0.pdnSave",
-    "docs/14-Maps-Creation/205-Blender/images",
     "docs/14-Maps-Creation/content.md",
-    "docs/14-Maps-Creation/205-Blender/350-Blender-Robotics-Workflow.md",
     "docs/14-Maps-Creation/205-Blender/index.md",
     "docs/14-Maps-Creation/205-Blender/300-Blender-Draft.md",
     "docs/14-Maps-Creation/205-Blender/350-Blender-Robotics-Workflow-Draft.md",
@@ -222,8 +226,6 @@
     "content.md",
     "README.md",
     "PROVENANCE.md",
-    "docs/14-Maps-Creation/020-Overview.md",
-    "docs/14-Maps-Creation/010-Motivation.md",
     "docs/14-Maps-Creation/200-Gazebo/index.md",
     "docs/14-Maps-Creation/000-Introduction.md"
   ]
