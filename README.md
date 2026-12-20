@@ -14,15 +14,15 @@ This is based on the data source from the model created by Willow Garage.
 ## Repository structure
 
 ``` text
-├───.obsidian           ==> Obsidian Configuration
-├───.vscode             ==> VS Code configuration
-├───blender             ==> Blender description
-├───docs                ==> Documentation source
-├───output              ==> Output Folder for the documentation
-├───post-shared         ==> Input folder for PDF generation
-├───pre-shared          ==> Input folder for PDF generation
-├───templates           ==> Template Input folder for PDF generation
-└───willowgarage_maps   ==> ROS 2 package
+.obsidian           ==> Obsidian Configuration
+.vscode             ==> VS Code configuration
+blender             ==> Blender description
+docs                ==> Documentation source
+output              ==> Output Folder for the documentation
+post-shared         ==> Input folder for PDF generation
+pre-shared          ==> Input folder for PDF generation
+templates           ==> Template Input folder for PDF generation
+willowgarage_maps   ==> ROS 2 package
 ```
 
 ## Build the books
