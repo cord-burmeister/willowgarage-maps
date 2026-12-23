@@ -11,12 +11,6 @@ find_package(ament_cmake REQUIRED)
 # further dependencies manually.
 # find_package(<dependency> REQUIRED)
 
-# Install the meshes files
-install(
-  DIRECTORY
-    meshes/
-  DESTINATION share/${PROJECT_NAME}/meshes
-)
 
 # Install the materials files
 install(
@@ -41,6 +35,13 @@ install(
   DESTINATION share/${PROJECT_NAME}/maps
 )
 
+
+# Install the meshes files
+install(
+  DIRECTORY
+  meshes/
+  DESTINATION share/${PROJECT_NAME}/meshes
+)
 
 # Install the models files
 install(

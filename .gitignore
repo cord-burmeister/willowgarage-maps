@@ -53,3 +53,7 @@ CATKIN_IGNORE
 output/
 
 *.blend1
+
+# Ignore the output as long as under development directories
+
+/willowgarage_maps/
