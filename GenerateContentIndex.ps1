@@ -132,7 +132,7 @@ function Write-FolderContentIndex {
         }
     }
 
-    $contentPath = Join-Path $FolderPath 'content.md'
+    $contentPath = Join-Path $FolderPath '.content.md'
     [System.IO.File]::WriteAllText(
         $contentPath,
         (($lines -join "`n") + "`n"),
@@ -168,7 +168,7 @@ foreach ($metadataRoot in ($metadataFiles | Group-Object DirectoryName)) {
         Write-FolderContentIndex -FolderPath $currentFolder.FullName -Title $folderTitle
     }
 
-    $contentPath = Join-Path $folder.FullName 'content.md'
+    $contentPath = Join-Path $folder.FullName '.content.md'
 
     $relativeContentPath = Get-RelativePath -FromDirectory $RepositoryRoot -ToPath $contentPath
     $folderIndexes += [PSCustomObject] @{
@@ -193,7 +193,7 @@ else {
     }
 }
 
-$rootContentPath = Join-Path $RepositoryRoot 'content.md'
+$rootContentPath = Join-Path $RepositoryRoot '.content.md'
 [System.IO.File]::WriteAllText(
     $rootContentPath,
     (($rootLines -join "`n") + "`n"),

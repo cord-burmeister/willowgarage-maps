@@ -57,3 +57,7 @@ output/
 # Ignore the output as long as under development directories
 
 /willowgarage_maps/
+
+# Ignore generated content index files
+.content.md
+*/.content.md
