@@ -36,7 +36,7 @@
       }
     },
     {
-      "query": "file:content.md",
+      "query": "file:.content.md",
       "color": {
         "a": 1,
         "rgb": 6084269
