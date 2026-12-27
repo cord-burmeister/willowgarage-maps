@@ -41,17 +41,18 @@ def generate_launch_description():
     gz_sim = launch.actions.IncludeLaunchDescription(
         launch.launch_description_sources.PythonLaunchDescriptionSource(
             os.path.join(pkg_ros_gz_sim, 'launch', 'gz_sim.launch.py')),
-            launch_arguments={'gz_args': PathJoinSubstitution([
-            package_dir,
-            'worlds',
-            'willowgarage.world'
-        ])}.items(),
+            launch_arguments={
+                'gz_args':  LaunchConfiguration('world')
+            }.items(),
+    )
+
+    declare_world = DeclareLaunchArgument(
+        'world',
+        default_value=os.path.join(package_dir, 'worlds', world_file_name),
+        description='SDF world file',
     )
     return LaunchDescription([
-        DeclareLaunchArgument(
-          'world',
-          default_value=[os.path.join(package_dir, 'worlds', world_file_name), ''],
-          description='SDF world file'),
+        declare_world,
         DeclareLaunchArgument(
             name='gui',
             default_value='false'
