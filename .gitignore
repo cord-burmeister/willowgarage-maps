@@ -59,6 +59,9 @@ output/
 /willowgarage_maps/worlds/
 /willowgarage_maps/models/
 /willowgarage_maps/meshes/
+/willowgarage_maps/maps/
 # Ignore generated content index files
 .content.md
 */.content.md
+
+*.lapin.bak
