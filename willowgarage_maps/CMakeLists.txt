@@ -35,14 +35,6 @@ install(
   DESTINATION share/${PROJECT_NAME}/maps
 )
 
-
-# Install the meshes files
-install(
-  DIRECTORY
-  meshes/
-  DESTINATION share/${PROJECT_NAME}/meshes
-)
-
 # Install the models files
 install(
   DIRECTORY
