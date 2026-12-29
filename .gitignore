@@ -56,8 +56,9 @@ output/
 
 # Ignore the output as long as under development directories
 
-/willowgarage_maps/
-
+/willowgarage_maps/worlds/
+/willowgarage_maps/models/
+/willowgarage_maps/meshes/
 # Ignore generated content index files
 .content.md
 */.content.md
