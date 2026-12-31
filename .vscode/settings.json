@@ -9,5 +9,16 @@
         "pandoc",
         "willowgarage"
     ],
-    "cmake.sourceDirectory": "C:/git/willowgarage-maps/willowgarage_maps"
+    "cmake.sourceDirectory": "C:/git/willowgarage-maps/willowgarage_maps",
+    "ROS2.distro": "humble",
+    "python.autoComplete.extraPaths": [
+        "C:\\opt\\ros\\humble\\x64\\Lib\\site-packages",
+        "C:\\opt\\ros\\humble\\x64\\lib\\python3.10\\dist-packages",
+        "c:\\opt\\ros\\humble\\x64\\Lib\\site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "C:\\opt\\ros\\humble\\x64\\Lib\\site-packages",
+        "C:\\opt\\ros\\humble\\x64\\lib\\python3.10\\dist-packages",
+        "c:\\opt\\ros\\humble\\x64\\Lib\\site-packages"
+    ]
 }

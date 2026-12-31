@@ -1,0 +1,16 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "C:\\opt\\ros\\humble\\x64\\include\\**",
+        "c:\\opt\\ros\\humble\\x64\\include\\**"
+      ],
+      "name": "ros2"
+    }
+  ],
+  "version": 4
+}
