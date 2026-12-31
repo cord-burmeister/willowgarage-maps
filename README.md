@@ -14,16 +14,28 @@ This is based on the data source from the model created by Willow Garage.
 ## Repository structure
 
 ``` text
-├───.obsidian           ==> Obsidian Configuration
-├───.vscode             ==> VS Code configuration
-├───blender             ==> Blender description
-├───docs                ==> Documentation source
-├───output              ==> Output Folder for the documentation
-├───post-shared         ==> Input folder for PDF generation
-├───pre-shared          ==> Input folder for PDF generation
-├───templates           ==> Template Input folder for PDF generation
-└───willowgarage_maps   ==> ROS 2 package
+.obsidian           ==> Obsidian Configuration
+.vscode             ==> VS Code configuration
+blender             ==> Blender description
+docs                ==> Documentation source
+output              ==> Output Folder for the documentation
+post-shared         ==> Input folder for PDF generation
+pre-shared          ==> Input folder for PDF generation
+templates           ==> Template Input folder for PDF generation
+willowgarage_maps   ==> ROS 2 package
 ```
+
+## Launch IFC scope worlds
+
+Use the IFC scope-aware launch file to resolve a world from `*_scopes.json` by project, site, and storey name:
+
+```bash
+ros2 launch willowgarage_maps view_ifc.launch.py project:=AC20_FZK_Haus_WallsAndOpenDoors_TX site:=Gelaende storey:=Erdgeschoss
+```
+
+- `project` maps to the `*_scopes.json` base name.
+- `site` is optional (site-level world).
+- `storey` is optional and requires `site` (storey-level world).
 
 ## Build the books
 

@@ -36,7 +36,7 @@
       }
     },
     {
-      "query": "file:content.md",
+      "query": "file:.content.md",
       "color": {
         "a": 1,
         "rgb": 6084269
@@ -49,10 +49,10 @@
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
+  "centerStrength": 0.294439024390244,
+  "repelStrength": 11.3804713804714,
+  "linkStrength": 0.625365853658537,
   "linkDistance": 250,
-  "scale": 0.7132754626224408,
+  "scale": 0.3628873693012105,
   "close": true
 }
